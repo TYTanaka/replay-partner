@@ -4,16 +4,12 @@
 
 現在の開発対象はUnity製Windows版で、初期のブラウザ版も公開しています。
 
-![タイトル画面](assets/title.png)
-
 ## 遊び方
 
 - ブラウザ版: https://yuuki20170731-svg.github.io/replay-partner/
 - Unity版: [配布ページ](https://github.com/TYTanaka/replay-partner/releases)からWindows版を確認できます。操作とUnityプロジェクトの起動方法は[unity/README.md](unity/README.md)を参照してください。
 
 ブラウザ版は、1部屋を10マス×8マスで表示します。キー移動は画面端への接近で追従し、タップ移動はカメラを固定したままマップ上の目的マスへ移動します。
-
-![ブラウザ版のタイトル画面](assets/browser-title.png)
 
 ## 仕組み
 
