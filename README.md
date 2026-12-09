@@ -27,12 +27,14 @@
 ## 技術構成
 
 - Unity版: Unity / C#（Windows版）
-- ブラウザ版: HTML / CSS / JavaScript（Canvas 2D、外部ライブラリ不使用）
-- 効果音: Web Audio APIで生成
+- ブラウザ版: TypeScript / Phaser 3 / Vite
 
 ## ローカルで開く（ブラウザ版）
 
-`index.html`をブラウザで開いてください。
+```bash
+npm install
+npm run dev
+```
 
 ## ライセンス
 
